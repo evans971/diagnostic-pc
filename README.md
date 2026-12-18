@@ -13,10 +13,12 @@ Application pour **Windows, Mac et Linux** qui analyse votre ordinateur (mémoir
 | Windows | [Diagnostic-PC-Windows.zip](https://github.com/evans971/diagnostic-pc/releases/download/derniere-version/Diagnostic-PC-Windows.zip) |
 | Mac | [Diagnostic-PC-macOS.zip](https://github.com/evans971/diagnostic-pc/releases/download/derniere-version/Diagnostic-PC-macOS.zip) |
 | Linux | [Diagnostic-PC-Linux.zip](https://github.com/evans971/diagnostic-pc/releases/download/derniere-version/Diagnostic-PC-Linux.zip) |
+| Téléphone Android | [Diagnostic-Telephone-Android.apk](https://github.com/evans971/diagnostic-pc/releases/download/derniere-version/Diagnostic-Telephone-Android.apk) |
 
 Décompressez le fichier, puis lancez l'application.
 - **Windows** : SmartScreen peut afficher un avertissement. Cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
 - **Mac** : la première fois, faites clic droit sur l'application > Ouvrir.
+- **Android** : ouvrez le fichier .apk depuis le téléphone, autorisez « Installer des applis inconnues » pour le navigateur, puis Installer.
 
 L'application vous prévient elle-même quand une nouvelle version sort.
 

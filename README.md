@@ -1,8 +1,8 @@
 # Diagnostic PC
 
-Application pour **Windows, Mac et Linux** qui analyse votre ordinateur (mémoire, stockage, applications, sécurité, mises à jour, batterie, température) et, en option, un téléphone Android.
+Application pour **Windows, Mac et Linux** qui analyse votre ordinateur (mémoire, stockage, applications, sécurité, mises à jour, batterie, température), et appli **Android** qui fait la même chose directement sur le téléphone.
 
-Éditeur : **Esuntech**, contact : evanslamalle971@outlook.fr. Version actuelle : **1.0.0**
+Éditeur : **Esuntech**, contact : evanslamalle971@outlook.fr. Version actuelle : **1.0.1**
 
 ## Télécharger
 

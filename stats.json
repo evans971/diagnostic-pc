@@ -1,19 +1,19 @@
 {
- "maj": "2026-12-18T18:17:59+00:00",
- "installations": 3,
- "lancements": 3,
+ "maj": "2026-12-18T18:52:12+00:00",
+ "installations": 4,
+ "lancements": 7,
  "version": "1.0.1",
  "publiee_le": "2026-12-18T01:01:24Z",
  "telechargements": {
-  "Windows": 0,
+  "Windows": 1,
   "Mac": 0,
   "Linux": 0
  },
  "historique": [
   {
    "date": "2026-12-18",
-   "installations": 3,
-   "lancements": 3
+   "installations": 4,
+   "lancements": 7
   }
  ]
 }

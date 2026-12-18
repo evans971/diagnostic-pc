@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-18T06:32:50+00:00",
+ "maj": "2026-12-18T12:42:33+00:00",
  "installations": 3,
  "lancements": 3,
  "version": "1.0.0",
  "publiee_le": "2026-12-18T01:01:24Z",
  "telechargements": {
-  "Windows": 4,
-  "Mac": 3,
-  "Linux": 3
+  "Windows": 0,
+  "Mac": 0,
+  "Linux": 0
  },
  "historique": [
   {

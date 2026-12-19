@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T22:45:12+00:00",
+ "maj": "2026-12-19T02:06:35+00:00",
  "installations": 4,
  "lancements": 7,
  "version": "1.0.1",
@@ -12,6 +12,11 @@
  "historique": [
   {
    "date": "2026-12-18",
+   "installations": 4,
+   "lancements": 7
+  },
+  {
+   "date": "2026-12-19",
    "installations": 4,
    "lancements": 7
   }

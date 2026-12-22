@@ -1,34 +1,45 @@
 {
- "maj": "2026-12-21T23:34:06+00:00",
- "installations": 4,
- "lancements": 7,
- "version": "1.0.1",
+ "maj": "2026-12-22T00:39:15+00:00",
+ "installations": 3,
+ "lancements": 6,
+ "android": {
+  "installations": 0,
+  "lancements": 0
+ },
+ "version": "1.1.0",
  "publiee_le": "2026-12-18T01:01:24Z",
  "telechargements": {
-  "Windows": 2,
-  "Mac": 1,
-  "Linux": 2
+  "Windows": 0,
+  "Mac": 0,
+  "Linux": 0,
+  "Android": 0
  },
  "historique": [
   {
    "date": "2026-12-18",
-   "installations": 4,
-   "lancements": 7
+   "installations": 3,
+   "lancements": 6
   },
   {
    "date": "2026-12-19",
-   "installations": 4,
-   "lancements": 7
+   "installations": 3,
+   "lancements": 6
   },
   {
    "date": "2026-12-20",
-   "installations": 4,
-   "lancements": 7
+   "installations": 3,
+   "lancements": 6
   },
   {
    "date": "2026-12-21",
-   "installations": 4,
-   "lancements": 7
+   "installations": 3,
+   "lancements": 6
+  },
+  {
+   "date": "2026-12-22",
+   "installations": 3,
+   "lancements": 6,
+   "android": 0
   }
  ]
 }

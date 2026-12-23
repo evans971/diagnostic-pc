@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-22T20:50:32+00:00",
+ "maj": "2026-12-23T01:22:22+00:00",
  "installations": 3,
  "lancements": 6,
  "android": {
   "installations": 1,
-  "lancements": 1
+  "lancements": 2
  },
  "version": "1.1.0",
  "publiee_le": "2026-12-22T00:38:55Z",
@@ -37,6 +37,12 @@
   },
   {
    "date": "2026-12-22",
+   "installations": 3,
+   "lancements": 6,
+   "android": 1
+  },
+  {
+   "date": "2026-12-23",
    "installations": 3,
    "lancements": 6,
    "android": 1

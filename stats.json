@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T17:44:52+00:00",
+ "maj": "2026-12-29T01:50:52+00:00",
  "installations": 3,
  "lancements": 6,
  "android": {
@@ -73,6 +73,12 @@
   },
   {
    "date": "2026-12-28",
+   "installations": 3,
+   "lancements": 6,
+   "android": 1
+  },
+  {
+   "date": "2026-12-29",
    "installations": 3,
    "lancements": 6,
    "android": 1
